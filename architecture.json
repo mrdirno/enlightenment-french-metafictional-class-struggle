@@ -1,0 +1,160 @@
+{
+  "book_id": "enlightenment-french-metafictional-class-struggle",
+  "title": "The Concierge's Key",
+  "tagline": "A dead concierge's smell unravels a writer's fiction and a city's fragile order.",
+  "target_words": 70000,
+  "actual_words": 68398,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Aesthetics of Decay",
+    "The Fiction of Class",
+    "Labor as Ghost in the Machine",
+    "Metafiction as Bourgeois Paralysis"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Smell",
+      "words": 2850
+    },
+    {
+      "ch": 2,
+      "title": "The Plumber",
+      "words": 2750
+    },
+    {
+      "ch": 3,
+      "title": "The Ledger",
+      "words": 2900
+    },
+    {
+      "ch": 4,
+      "title": "The Button Manufacturer",
+      "words": 2800
+    },
+    {
+      "ch": 5,
+      "title": "The Lace Curtain",
+      "words": 2950
+    },
+    {
+      "ch": 6,
+      "title": "The Water Valve",
+      "words": 2700
+    },
+    {
+      "ch": 7,
+      "title": "The Unwritten Page",
+      "words": 3100
+    },
+    {
+      "ch": 8,
+      "title": "The Funeral of a Function",
+      "words": 2850
+    },
+    {
+      "ch": 9,
+      "title": "The Architect's Empty Room",
+      "words": 3000
+    },
+    {
+      "ch": 10,
+      "title": "The Colonial Silence",
+      "words": 2750
+    },
+    {
+      "ch": 11,
+      "title": "The Baguette's Journey",
+      "words": 2600
+    },
+    {
+      "ch": 12,
+      "title": "The Dust on the Parquet",
+      "words": 2900
+    },
+    {
+      "ch": 13,
+      "title": "The Rent",
+      "words": 3100
+    },
+    {
+      "ch": 14,
+      "title": "The Blinking Cursor",
+      "words": 2800
+    },
+    {
+      "ch": 15,
+      "title": "The Blue Overalls",
+      "words": 2950
+    },
+    {
+      "ch": 16,
+      "title": "The Metaphor Unlocks the Door",
+      "words": 2700
+    },
+    {
+      "ch": 17,
+      "title": "The Proper Channels",
+      "words": 2850
+    },
+    {
+      "ch": 18,
+      "title": "The Blanquette de Veau",
+      "words": 3000
+    },
+    {
+      "ch": 19,
+      "title": "The Celestial Fine Print",
+      "words": 2750
+    },
+    {
+      "ch": 20,
+      "title": "The Dog Chasing Its Tail",
+      "words": 2900
+    },
+    {
+      "ch": 21,
+      "title": "The Uninvited Guest",
+      "words": 3100
+    },
+    {
+      "ch": 22,
+      "title": "The Key Scrapes Again",
+      "words": 2650
+    },
+    {
+      "ch": 23,
+      "title": "The Circumference of the Problem",
+      "words": 3000
+    },
+    {
+      "ch": 24,
+      "title": "The Ellipsis",
+      "words": 3200
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a chapter from the perspective of the boulanger's boy, delivering bread through a building haunted by the smell of death and the whispers of its tenants.",
+      "Compose Madame Bouchard's ledger, found after her death, detailing every petty transaction, slight, and observation of the building's inhabitants.",
+      "Script the dinner conversation between Lucien, Mathilde, and the Dubois, where the unspoken presence of the dead concierge warps every word about buttons and tariffs.",
+      "Write the internal monologue of Leo Gabin, the plumber, as he moves through the spaces of the bourgeoisie, fixing the leaks in their world while navigating his own."
+    ],
+    "technical": [
+      "Build a 'Smell Map' visualization tool that layers the novel's descriptions of odor (decay, spice, dust, cigarettes) over the building's floor plan, tracking its permeation of class boundaries.",
+      "Create a 'Metafiction Engine' that allows a user to input a story premise and then generates the nested, self-referential commentary Lucien would apply, analyzing his own narrative choices in real-time."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Denis Diderot",
+      "Italo Calvino",
+      "Annie Ernaux",
+      "Honoré de Balzac"
+    ]
+  },
+  "cover_prompt": "A solitary writer in a threadbare suit stands frozen before a grand, tarnished concierge's desk in a decaying Parisian apartment lobby, his manuscript pages scattered like fallen leaves across the marble floor, his face a mask of horrified revelation as he inhales a lingering, spectral scent of lavender and rot, [Detailed Scene & Context: the opulent but crumbling architecture features peeling gold leaf, water-stained velvet drapes, and a single, ornate key resting on the blotter, with ghostly, semi-transparent impressions of serving staff moving silently in the background shadows], [Artistic Style & Medium: in the atmospheric and textural style of an etching by Charles Meryon combined with the somber, psychological interiors of Vilhelm Hammershøi, rendered with the gritty, material depth of a mezzotint print], [Composition & Camera: book cover framing, a centered and claustrophobic composition looking over the writer's shoulder, a dramatic low-angle emphasizing the vaulted, oppressive ceiling], [Lighting & Color Palette: dramatic chiaroscuro lighting from a single dusty skylight, a color palette of muted sepia, oxidized green, ash grey, and faded gold with a single spot of bloody crimson on a dropped pen], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
